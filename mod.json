@@ -1,0 +1,7 @@
+{
+    "name": "Speedrun Practice Tool",
+    "description": "Complete speedrun practice mod: speed HUD, level warp commands, timer, attempt reset, and time tracking.",
+    "version": "1.0.0",
+    "incompatible": "",
+    "pausable": true
+}
